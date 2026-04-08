@@ -3,6 +3,4 @@ datasets_log.md
 __pycache__/
 .ipynb_checkpoints/
 AI - ML LAB MANUAL.pdf
-Expt7i_AveragingMethod.ipynb
-Expt7ii_AdaBoost.ipynb
-Expt7iii_GradientDescent.ipynb
+ex7/
