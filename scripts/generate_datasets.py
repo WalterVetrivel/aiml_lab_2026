@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 import os
 
-directory = r'D:\test\AIMLLabTest'
+directory = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'Datasets')
 
 # 1. spam.csv
 print("Downloading spam.csv...")
@@ -84,3 +84,14 @@ data_animals = {
 df_animals = pd.DataFrame(data_animals)
 df_animals.to_csv(os.path.join(directory, 'animals.csv'), index=False)
 print("Saved animals.csv")
+
+# 8. boston.csv
+print("Downloading boston.csv...")
+try:
+    # load_boston was removed from scikit-learn in version 1.2, so the file is taken from an older release
+    boston_url = "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.1.3/sklearn/datasets/data/boston_house_prices.csv"
+    df_boston = pd.read_csv(boston_url, skiprows=1)
+    df_boston.to_csv(os.path.join(directory, 'boston.csv'), index=False)
+    print("Saved boston.csv")
+except Exception as e:
+    print(f"Error downloading boston.csv: {e}")

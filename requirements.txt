@@ -1,7 +1,7 @@
-pandas
-scikit-learn
+pandas>=3.0
+scikit-learn>=1.8
 numpy
 matplotlib
-pgmpy
-nbformat
-ipykernel
+pgmpy>=1.1.2
+notebook
+ipywidgets
